@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Docker | Hafiz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Righteous&family=Ubuntu:wght@300;400;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at top left, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Ubuntu', sans-serif;
+            overflow: hidden;
+        }
+
+        /* Ornamen Lingkaran di Background */
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            z-index: 1;
+            animation: float 10s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-50px) rotate(180deg); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+            padding: 50px 40px;
+            text-align: center;
+            color: white;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Avatar 3D Style */
+        .profile-icon {
+            width: 140px;
+            height: 140px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            margin: 0 auto 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 70px;
+            color: #4facfe;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+            /* Efek 3D sedikit miring */
+            transform: perspective(500px) rotateY(10deg);
+        }
+
+        h1 {
+            font-family: 'Righteous', cursive;
+            font-size: 32px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .divider {
+            height: 4px;
+            width: 60px;
+            background: white;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        .data-box {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 25px;
+            border-radius: 20px;
+            text-align: left;
+            margin-top: 30px;
+        }
+
+        .data-item {
+            margin-bottom: 15px;
+            font-size: 17px;
+            display: flex;
+            align-items: flex-start;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 10px;
+        }
+
+        .data-item:last-child {
+            border: none;
+            margin-bottom: 0;
+        }
+
+        .label {
+            font-weight: 300;
+            opacity: 0.8;
+            min-width: 80px; /* Menyamakan lebar label */
+        }
+
+        .colon {
+            margin-right: 10px;
+        }
+
+        .value {
+            font-weight: 700;
+            word-break: break-word;
+        }
+
+        .footer-tag {
+            margin-top: 30px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="circle" style="width: 200px; height: 200px; top: 10%; left: 10%;"></div>
+    <div class="circle" style="width: 150px; height: 150px; bottom: 15%; right: 10%; animation-delay: -2s;"></div>
+
+    <div class="container">
+        <div class="card">
+            <div class="profile-icon">
+                <i class="fa-solid fa-display"></i>
+            </div>
+            
+            <h1>MY PROFILE</h1>
+            <div class="divider"></div>
+            
+            <div class="data-box">
+                <div class="data-item">
+                    <span class="label">Name</span>
+                    <span class="colon">:</span>
+                    <span class="value">Muhamad Hafiz Mukti Wibowo</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Class</span>
+                    <span class="colon">:</span>
+                    <span class="value">XI RPL</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Hobby</span>
+                    <span class="colon">:</span>
+                    <span class="value">Gamers</span>
+                </div>
+            </div>
+
+            <p class="footer-tag">FYZZZ</p>
+        </div>
+    </div>
+
+</body>
+</html>
